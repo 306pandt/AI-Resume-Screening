@@ -1,0 +1,481 @@
+job_role,required_skills,candidate_skills,job_description,match_label
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, power bi, python, sql, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, pandas, excel, sql, python, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, sql, pandas, excel",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, pandas, excel, power bi, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, pandas, python, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, pandas, excel, power bi",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, pandas, python, power bi, sql, excel",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, statistics, power bi",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, python, sql, power bi",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, power bi, python, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, statistics, excel, pandas, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, pandas, statistics, sql, power bi, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, python, sql",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, statistics, excel, pandas, power bi",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, statistics, pandas, power bi, excel, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, pandas, python, power bi, excel, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, excel, power bi, pandas, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, python, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, sql, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, statistics, power bi, sql, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, python, pandas, statistics, sql, excel",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, sql, excel",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, python, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, python, excel, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, excel, sql, pandas, power bi",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, sql, statistics, power bi, excel, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, sql, python, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, python, excel, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, pandas, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, pandas, sql",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, python, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, python, pandas, power bi, excel, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, pandas, power bi, excel",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, sql, statistics, power bi, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, statistics, pandas, power bi, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, pandas, python, sql, statistics, power bi",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, statistics, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, power bi, excel",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, excel, sql, pandas, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, excel, sql, power bi, pandas, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, pandas, excel, statistics, sql, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, statistics, power bi, python, excel, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, sql, excel, statistics, power bi",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, python, pandas, excel, power bi, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, excel, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, python, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, statistics, python, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, python, pandas, sql, excel, power bi",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, python, power bi, pandas, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, statistics, python, power bi, excel, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, pandas, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, python, power bi, excel, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, sql, statistics, power bi, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, power bi, sql, python, excel",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, sql, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, statistics, excel, power bi",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, power bi, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","excel, pandas, python, power bi, sql, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, statistics, pandas, power bi, python, excel",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, excel, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, excel, pandas, sql, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, pandas, python, excel, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, python, pandas, excel, statistics",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, power bi, excel, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, power bi, excel, statistics, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, pandas, python",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, excel, python, statistics",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, pandas, excel, sql, statistics, python",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, excel, statistics, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","power bi, sql, pandas",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","sql, excel, power bi, statistics, python, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, power bi, excel, sql, pandas",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","pandas, statistics, power bi, python, excel, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, excel, power bi, sql",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, power bi, sql",python sql excel power bi statistics pandas,0
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","statistics, power bi, pandas, python, excel, sql",python sql excel power bi statistics pandas,1
+Data Analyst,"python, sql, excel, power bi, statistics, pandas","python, pandas, sql, excel, statistics, power bi",python sql excel power bi statistics pandas,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, scikit-learn, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, pandas, numpy, python, statistics",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, python, statistics, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, python, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, python, scikit-learn, statistics, pandas, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, machine learning, pandas, python, statistics",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, statistics, machine learning, numpy, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, python, statistics, scikit-learn, pandas, numpy",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, numpy, python, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, machine learning, pandas, python, statistics, scikit-learn",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, statistics, pandas, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, numpy, statistics",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, pandas, numpy, python, statistics, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, pandas, scikit-learn, statistics, python, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, python, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, numpy, statistics, pandas, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, machine learning, numpy, python, scikit-learn, statistics",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, pandas, statistics",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, pandas, statistics, machine learning, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, machine learning, python, statistics, scikit-learn, numpy",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, python, statistics, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, scikit-learn, statistics, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, machine learning, scikit-learn, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, scikit-learn, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, statistics, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, numpy, statistics",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, numpy, pandas, scikit-learn, statistics, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, scikit-learn, numpy, machine learning, pandas",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, pandas, statistics, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, numpy, machine learning, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, statistics, python, pandas, scikit-learn, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, python, numpy, statistics, scikit-learn, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, pandas, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, scikit-learn, pandas, machine learning, numpy, statistics",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, statistics, pandas, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, scikit-learn, python, statistics, pandas",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, numpy, machine learning, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, pandas, statistics",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, pandas, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, machine learning, pandas, numpy, scikit-learn, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, machine learning, scikit-learn, numpy, statistics, pandas",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, statistics, machine learning, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, machine learning, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, statistics, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, machine learning, python, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, python, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, numpy, statistics, pandas, machine learning, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, python, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, machine learning, python, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, scikit-learn, machine learning, statistics, numpy, pandas",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, statistics, numpy, machine learning, scikit-learn, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, numpy, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, scikit-learn, python, statistics, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, numpy, statistics, scikit-learn, python, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, pandas, statistics, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, pandas, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, numpy, scikit-learn, statistics",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, numpy, pandas, python, machine learning, statistics",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, statistics, scikit-learn, numpy, pandas, python",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, statistics, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, numpy, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, numpy, python, pandas, scikit-learn",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, pandas, statistics, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, scikit-learn, numpy, statistics, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, scikit-learn, pandas, python, machine learning",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, python, scikit-learn, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, numpy, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, scikit-learn, python, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, scikit-learn, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","numpy, statistics, python",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, pandas, scikit-learn",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, pandas, python, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","pandas, scikit-learn, numpy",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","machine learning, statistics, python, pandas, numpy, scikit-learn",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, machine learning, numpy, pandas",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","statistics, python, numpy, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","scikit-learn, statistics, pandas, python, machine learning, numpy",python machine learning statistics pandas numpy scikit-learn,1
+Data Scientist,"python, machine learning, statistics, pandas, numpy, scikit-learn","python, statistics, machine learning",python machine learning statistics pandas numpy scikit-learn,0
+Web Developer,"html, css, javascript, react, git, api","css, javascript, git, api, react",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, react, git, javascript, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, react, javascript, api",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, react, api",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, css, react, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","html, css, git, react, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, git, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, git, api, html, react, css",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","react, html, git, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, javascript, css, react, html, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, react, javascript, api, css, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, react, css, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","html, api, git, css, javascript",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, api, css, html, javascript, react",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","css, api, react, git, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, html, css, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, html, react, css, javascript, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, react, javascript, css, html, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, api, css, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, git, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, css, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, javascript, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, api, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","git, javascript, html, react, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, git, css, react, html, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","css, api, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, javascript, html, css, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, api, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, html, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, css, html, api, git, javascript",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, css, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, javascript, git, html, api, react",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, css, html, api, react, javascript",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, css, react, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, javascript, api, css, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, git, api, react, html, css",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, css, git, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, git, html, javascript, api, css",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, css, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, css, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, html, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","git, html, javascript, api",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","git, css, react",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, html, javascript, git, css",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, html, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","html, css, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, react, api, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, javascript, api, react, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","api, css, javascript, react, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, css, html",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, react, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, git, api, react, css, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, html, react, git, css, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, api, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, javascript, css, git, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","react, git, api, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, api, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, html, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, react, api, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, javascript, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","git, css, react, html, javascript",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","react, api, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, git, css, react",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","api, javascript, html, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","react, git, javascript",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","html, api, git, react, css",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, javascript, git, css, react, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, javascript, html, api, react",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, html, api, javascript, react",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","css, git, react, javascript, api, html",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, css, react, html, api, git",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","git, javascript, html, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, css, html, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, html, react, git, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","javascript, git, css, react, html, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","react, html, css, api",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, css, api, git",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","javascript, react, css",html css javascript react git api,0
+Web Developer,"html, css, javascript, react, git, api","css, html, git, javascript, react, api",html css javascript react git api,1
+Web Developer,"html, css, javascript, react, git, api","html, react, javascript, api, css, git",html css javascript react git api,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, python, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, django, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, debugging, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, flask, debugging, django, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, debugging, django, flask, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","django, oop, sql, debugging, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, debugging, django, flask, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, django, python, sql, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, debugging, sql, flask, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, debugging, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, flask, oop, python",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, django, python, flask, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","django, flask, debugging, oop, sql, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, debugging, python, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, django, oop, debugging",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, flask, python, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, oop, django, python, flask, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","django, flask, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, python, sql, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, flask, oop, django, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, debugging, flask, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, flask, sql, django, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, debugging, flask, django, python, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, python, django, oop, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, debugging, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, flask, python",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, oop, debugging, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, debugging, oop, python, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, flask, django, debugging",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, python, debugging, oop, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","flask, python, debugging, django, sql, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, django, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, python, debugging, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, debugging, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, sql, django, oop, python, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","django, oop, flask, sql, debugging, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, flask, python",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, django, sql, python, flask, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, sql, debugging, flask, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","flask, python, django, oop, sql, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","django, sql, python, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, python, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, sql, python, flask, debugging, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, python",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, flask, sql",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, debugging, django, python, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, django, debugging",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, debugging, flask, oop, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, django, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, python, django, debugging, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, flask, debugging, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, sql, flask, oop, debugging, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, debugging, django, flask, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, django, debugging, python, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, sql, debugging, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, sql, flask, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, django, debugging, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","flask, oop, django, python, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, sql, python, django, flask, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","flask, debugging, sql, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, django, sql, python, debugging, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, debugging, oop, python, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, python, oop, debugging, flask",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, django, flask, debugging, oop, sql",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, django, oop, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","django, sql, oop, python, debugging",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","oop, flask, python, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","sql, oop, debugging, django, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, django, flask, oop, debugging, python",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, debugging, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, flask, debugging, oop",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","oop, sql, debugging, django",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","python, debugging, flask, sql, oop, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, debugging, django, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","debugging, oop, flask",python oop django flask sql debugging,0
+Python Developer,"python, oop, django, flask, sql, debugging","flask, sql, debugging, oop, django",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","sql, django, python, flask, debugging, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","flask, python, sql, debugging, oop",python oop django flask sql debugging,1
+Python Developer,"python, oop, django, flask, sql, debugging","python, oop, sql, debugging, flask",python oop django flask sql debugging,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, communication, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, communication, content marketing, google analytics, canva, social media",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, communication, canva",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, content marketing, seo, social media, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, seo, canva, social media, content marketing, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, google analytics, communication, seo, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, social media, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, google analytics, canva, communication, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, canva, google analytics, seo, social media, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, communication, social media, seo, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, content marketing, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, social media, communication, seo, content marketing, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, seo, content marketing, social media, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, content marketing, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, seo, communication, social media, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, communication, canva, social media, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, social media, content marketing, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, social media, canva, seo, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, seo, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, canva, content marketing, communication, social media",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, seo, communication, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, content marketing, communication, canva, google analytics, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, communication, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, content marketing, canva, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, communication, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, google analytics, communication, social media, content marketing, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, communication, social media, seo, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, canva, seo, content marketing, google analytics",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, communication, google analytics, social media, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, google analytics, content marketing, communication, social media",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, google analytics, seo, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, social media, communication, canva",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, social media, content marketing, canva, seo, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, social media, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, seo, google analytics, social media, canva, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, communication, seo, social media",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, content marketing, seo, communication, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, content marketing, canva",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, communication, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, content marketing, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, seo, communication, canva, social media",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, content marketing, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, communication, canva",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, canva, seo, communication, social media, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, content marketing, communication, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, social media, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, canva, social media, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, communication, social media, content marketing, google analytics, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, social media, seo, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, google analytics, communication, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, communication, social media, google analytics, content marketing, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, social media, canva, google analytics, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, canva, content marketing, social media, communication",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, social media, communication, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, seo, social media",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, google analytics, communication, seo, social media, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, google analytics, seo, communication, social media, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, seo, communication, social media, google analytics, content marketing",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, social media, communication, seo, google analytics, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, seo, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, social media, communication, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, social media, content marketing, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, social media, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, canva, content marketing",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, canva, google analytics, social media, seo",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","content marketing, seo, communication, canva, social media, google analytics",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, content marketing, google analytics",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, social media, content marketing, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","canva, social media, communication",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, google analytics, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","social media, communication, google analytics, content marketing, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","seo, google analytics, social media, communication, content marketing, canva",seo social media content marketing google analytics canva communication,1
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","google analytics, communication, social media, seo",seo social media content marketing google analytics canva communication,0
+Digital Marketing,"seo, social media, content marketing, google analytics, canva, communication","communication, content marketing, google analytics",seo social media content marketing google analytics canva communication,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, requirements analysis, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, communication, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, communication, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, communication, requirements analysis, excel, sql, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, documentation, excel",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, sql, power bi, communication, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, documentation, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, communication, sql, documentation, requirements analysis, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, communication, documentation, requirements analysis, sql, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, sql, documentation, communication, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, power bi, excel",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, requirements analysis, power bi, excel, sql, documentation",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, requirements analysis, power bi, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, documentation, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, power bi, sql",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, excel, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, communication, power bi, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, sql, excel, communication, documentation",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, excel, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, communication, power bi, excel, documentation, requirements analysis",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, sql, power bi, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, power bi, sql, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, sql, power bi, documentation, requirements analysis, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, power bi, excel, sql, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, communication, requirements analysis, documentation, sql, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, excel, documentation, requirements analysis, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, sql, excel, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, communication, excel, sql",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, documentation, power bi, communication, sql, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, requirements analysis, sql, excel, documentation, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, sql, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, communication, documentation, power bi, requirements analysis, sql",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, sql, communication, documentation",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, requirements analysis, power bi, excel, sql",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, sql, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, power bi, documentation, excel, sql",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, sql, excel, communication, documentation, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, sql, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, sql, excel, documentation, requirements analysis, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, excel, sql, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, power bi, communication, sql",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, sql",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, communication, requirements analysis, documentation, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, sql, excel, documentation",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, requirements analysis, power bi, sql, documentation, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, sql, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, documentation, sql, communication, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, communication, power bi, sql, documentation",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, excel, communication, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, power bi, sql, communication, excel",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, requirements analysis, documentation, excel, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, documentation, power bi, requirements analysis",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, requirements analysis, excel, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, sql, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, communication, sql",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, excel, requirements analysis, documentation, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, excel, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, sql, communication, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, communication, requirements analysis, excel, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, sql, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, sql, communication, requirements analysis, excel, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, excel, sql, communication",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, excel, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, documentation, power bi, excel, sql, requirements analysis",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, sql, documentation",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, documentation, sql, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, sql, communication, excel",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, power bi, communication, excel, sql",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","excel, power bi, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, requirements analysis, excel, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, excel, sql",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, power bi, requirements analysis, excel",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","sql, communication, excel",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","power bi, documentation, requirements analysis",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","documentation, sql, power bi",excel sql power bi requirements analysis communication documentation,0
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, sql, documentation, power bi, excel, communication",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","requirements analysis, documentation, communication, sql, power bi",excel sql power bi requirements analysis communication documentation,1
+Business Analyst,"excel, sql, power bi, requirements analysis, communication, documentation","communication, documentation, requirements analysis, sql, excel",excel sql power bi requirements analysis communication documentation,1
